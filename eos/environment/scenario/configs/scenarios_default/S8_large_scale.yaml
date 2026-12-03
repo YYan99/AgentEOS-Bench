@@ -1,0 +1,5 @@
+scenario: large_scale
+seed: 7
+task_count: 1000
+num_satellites: 10
+num_planes: 5

@@ -1,0 +1,5 @@
+algorithm: ppo
+planner_defaults:
+  # model_path is intentionally required from the caller.
+  device: cpu
+  deterministic: true

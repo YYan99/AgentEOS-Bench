@@ -1,0 +1,272 @@
+[
+  {
+    "tier": "200-3",
+    "path": "benchmark/instances/200-3/taskset_200-3_200_3_seed91000/instance.json",
+    "tasks": 200,
+    "satellites": 3,
+    "seed": 91000,
+    "windows": 519,
+    "sha256": "78ee2c92be119d211df91957b9d46460593db35544e81d9d81f2f6e1c74eb390"
+  },
+  {
+    "tier": "200-3",
+    "path": "benchmark/instances/200-3/taskset_200-3_200_3_seed91001/instance.json",
+    "tasks": 200,
+    "satellites": 3,
+    "seed": 91001,
+    "windows": 506,
+    "sha256": "d7d570428a805323c204343374da438fd9e0048f950d5e3860a214f5a84c6ab1"
+  },
+  {
+    "tier": "200-3",
+    "path": "benchmark/instances/200-3/taskset_200-3_200_3_seed91002/instance.json",
+    "tasks": 200,
+    "satellites": 3,
+    "seed": 91002,
+    "windows": 497,
+    "sha256": "cb2ab498e8ed3f7a1e2d5804336afa2c92cd449acab4f3eefa2b0fa2e55b902c"
+  },
+  {
+    "tier": "200-3",
+    "path": "benchmark/instances/200-3/taskset_200-3_200_3_seed91003/instance.json",
+    "tasks": 200,
+    "satellites": 3,
+    "seed": 91003,
+    "windows": 508,
+    "sha256": "24a1431893935a916fdd0544ec02702358fb937bacc27489cb30bd3c7943f0e3"
+  },
+  {
+    "tier": "200-3",
+    "path": "benchmark/instances/200-3/taskset_200-3_200_3_seed91004/instance.json",
+    "tasks": 200,
+    "satellites": 3,
+    "seed": 91004,
+    "windows": 497,
+    "sha256": "fffa9f0d74232b06ae6928320ca5c41cac522850a07955317ec7983355e8d3ac"
+  },
+  {
+    "tier": "300-3",
+    "path": "benchmark/instances/300-3/train_uniform_300_3_seed61000/instance.json",
+    "tasks": 300,
+    "satellites": 3,
+    "seed": 61000,
+    "windows": 734,
+    "sha256": "5d1e7d38d55893e5b8ba0e7118a50a8c575ae7afd9cf1c452c327d69bf8e81c0"
+  },
+  {
+    "tier": "300-3",
+    "path": "benchmark/instances/300-3/train_uniform_300_3_seed61001/instance.json",
+    "tasks": 300,
+    "satellites": 3,
+    "seed": 61001,
+    "windows": 741,
+    "sha256": "29ce32fa7a59cd55b5fad21b184cbda32027393031bd9e239ac226f8e5064d12"
+  },
+  {
+    "tier": "300-3",
+    "path": "benchmark/instances/300-3/train_uniform_300_3_seed61002/instance.json",
+    "tasks": 300,
+    "satellites": 3,
+    "seed": 61002,
+    "windows": 740,
+    "sha256": "6f5e1d5de47ac371b22bb7507e34d0d69ac6cd30d9aa6c077757505367ed77cb"
+  },
+  {
+    "tier": "300-3",
+    "path": "benchmark/instances/300-3/train_uniform_300_3_seed61003/instance.json",
+    "tasks": 300,
+    "satellites": 3,
+    "seed": 61003,
+    "windows": 762,
+    "sha256": "2c742f30d5b741bfd419585db21d6ba03f0df8a5255c9e3f3a6f8ec05a7cc4f2"
+  },
+  {
+    "tier": "300-3",
+    "path": "benchmark/instances/300-3/train_uniform_300_3_seed61004/instance.json",
+    "tasks": 300,
+    "satellites": 3,
+    "seed": 61004,
+    "windows": 730,
+    "sha256": "736fbe51f2c959a9b26bf0f1cd80ee83206d9e350c5bfac0a3db6b094c0638ba"
+  },
+  {
+    "tier": "500-4",
+    "path": "benchmark/instances/500-4/taskset_500-4_500_4_seed92000/instance.json",
+    "tasks": 500,
+    "satellites": 4,
+    "seed": 92000,
+    "windows": 1667,
+    "sha256": "ff6cadf765db49ab61c3fa9f5729b3ec1c03f1e2ae5608a21fa80e04e849bd82"
+  },
+  {
+    "tier": "500-4",
+    "path": "benchmark/instances/500-4/taskset_500-4_500_4_seed92001/instance.json",
+    "tasks": 500,
+    "satellites": 4,
+    "seed": 92001,
+    "windows": 1675,
+    "sha256": "69e6f1512c533e246bd8cab81d93d7322cec30a70df5b5a7b6c032e3a46862e2"
+  },
+  {
+    "tier": "500-4",
+    "path": "benchmark/instances/500-4/taskset_500-4_500_4_seed92002/instance.json",
+    "tasks": 500,
+    "satellites": 4,
+    "seed": 92002,
+    "windows": 1655,
+    "sha256": "feae8a78e166f50758fb984df9f8f78e99bb7bfb23c951d498d8824f1e4295fa"
+  },
+  {
+    "tier": "500-4",
+    "path": "benchmark/instances/500-4/taskset_500-4_500_4_seed92003/instance.json",
+    "tasks": 500,
+    "satellites": 4,
+    "seed": 92003,
+    "windows": 1672,
+    "sha256": "149b66667066afee253b800bf864ec6b315dca685a314c55aa4a0eb37150e2ab"
+  },
+  {
+    "tier": "500-4",
+    "path": "benchmark/instances/500-4/taskset_500-4_500_4_seed92004/instance.json",
+    "tasks": 500,
+    "satellites": 4,
+    "seed": 92004,
+    "windows": 1625,
+    "sha256": "bea8ce18c259c58b0bb5ec7a337d72f0710c465b2fd5c625d19e6a8796538a54"
+  },
+  {
+    "tier": "800-5",
+    "path": "benchmark/instances/800-5/taskset_800-5_800_5_seed93000/instance.json",
+    "tasks": 800,
+    "satellites": 5,
+    "seed": 93000,
+    "windows": 3331,
+    "sha256": "48c0200875ec3ad3c7c744323fa4be16945739ea94093dc5bc1c9999cba94919"
+  },
+  {
+    "tier": "800-5",
+    "path": "benchmark/instances/800-5/taskset_800-5_800_5_seed93001/instance.json",
+    "tasks": 800,
+    "satellites": 5,
+    "seed": 93001,
+    "windows": 3320,
+    "sha256": "ba91811521e34777f052c1d0e75838a9ac8261b4b0231571cc8d1821741627dc"
+  },
+  {
+    "tier": "800-5",
+    "path": "benchmark/instances/800-5/taskset_800-5_800_5_seed93002/instance.json",
+    "tasks": 800,
+    "satellites": 5,
+    "seed": 93002,
+    "windows": 3321,
+    "sha256": "cbea255183344a2bc116ae6878f492f85ac97fd6f8c6f2e45b15bc45d496b1f1"
+  },
+  {
+    "tier": "800-5",
+    "path": "benchmark/instances/800-5/taskset_800-5_800_5_seed93003/instance.json",
+    "tasks": 800,
+    "satellites": 5,
+    "seed": 93003,
+    "windows": 3320,
+    "sha256": "9f99ff997c05a695777fa04417a344897045ea12b0c9c481897bd1fcaae28af3"
+  },
+  {
+    "tier": "800-5",
+    "path": "benchmark/instances/800-5/taskset_800-5_800_5_seed93004/instance.json",
+    "tasks": 800,
+    "satellites": 5,
+    "seed": 93004,
+    "windows": 3320,
+    "sha256": "282ce4c9356deaf9576a1f733d7d1f9efb5d580abb6ed564f21d0cb14153186c"
+  },
+  {
+    "tier": "1600-8",
+    "path": "benchmark/instances/1600-8/taskset_1600-8_1600_8_seed94000/instance.json",
+    "tasks": 1600,
+    "satellites": 8,
+    "seed": 94000,
+    "windows": 10647,
+    "sha256": "ac3702c666df1b5b62974a57b55352b0a7808960732d1a6cb79f7d86ed9c0747"
+  },
+  {
+    "tier": "1600-8",
+    "path": "benchmark/instances/1600-8/taskset_1600-8_1600_8_seed94001/instance.json",
+    "tasks": 1600,
+    "satellites": 8,
+    "seed": 94001,
+    "windows": 10656,
+    "sha256": "456a176046add24af48b492c979afe33b1003086eb51ef97a35b6f18ca1bf61c"
+  },
+  {
+    "tier": "1600-8",
+    "path": "benchmark/instances/1600-8/taskset_1600-8_1600_8_seed94002/instance.json",
+    "tasks": 1600,
+    "satellites": 8,
+    "seed": 94002,
+    "windows": 10605,
+    "sha256": "e84276735a7eacceaaae694175ff5e183c5008eb6b090777c78efc836a6c361c"
+  },
+  {
+    "tier": "1600-8",
+    "path": "benchmark/instances/1600-8/taskset_1600-8_1600_8_seed94003/instance.json",
+    "tasks": 1600,
+    "satellites": 8,
+    "seed": 94003,
+    "windows": 10596,
+    "sha256": "13354649103002250c6b4964bd962875603f1ed7d7df1ba5a948878b7c7dff63"
+  },
+  {
+    "tier": "1600-8",
+    "path": "benchmark/instances/1600-8/taskset_1600-8_1600_8_seed94004/instance.json",
+    "tasks": 1600,
+    "satellites": 8,
+    "seed": 94004,
+    "windows": 10651,
+    "sha256": "b444cd94022476ca5e1292d439bfc5735c5ddf2efd76d7c71f58e3ecacdb4cab"
+  },
+  {
+    "tier": "2000-10",
+    "path": "benchmark/instances/2000-10/taskset_2000-10_2000_10_seed95000/instance.json",
+    "tasks": 2000,
+    "satellites": 10,
+    "seed": 95000,
+    "windows": 16592,
+    "sha256": "33a98a50a2ee7877e13640e0eb04131949e55eda00b342578c2432fec83c4e2b"
+  },
+  {
+    "tier": "2000-10",
+    "path": "benchmark/instances/2000-10/taskset_2000-10_2000_10_seed95001/instance.json",
+    "tasks": 2000,
+    "satellites": 10,
+    "seed": 95001,
+    "windows": 16573,
+    "sha256": "9e2c3a247c80adcac5a5699c29b675d1805a4247461d6ae7b489ccbc921adf76"
+  },
+  {
+    "tier": "2000-10",
+    "path": "benchmark/instances/2000-10/taskset_2000-10_2000_10_seed95002/instance.json",
+    "tasks": 2000,
+    "satellites": 10,
+    "seed": 95002,
+    "windows": 16648,
+    "sha256": "2b422382561ad5097e7aca960c15a7ea56031959bba71bc8bbe1b431300239ca"
+  },
+  {
+    "tier": "2000-10",
+    "path": "benchmark/instances/2000-10/taskset_2000-10_2000_10_seed95003/instance.json",
+    "tasks": 2000,
+    "satellites": 10,
+    "seed": 95003,
+    "windows": 16456,
+    "sha256": "2942a140aac7cdb30a41872cdceff6f45c903b212121a842e4f66120a278b08c"
+  },
+  {
+    "tier": "2000-10",
+    "path": "benchmark/instances/2000-10/taskset_2000-10_2000_10_seed95004/instance.json",
+    "tasks": 2000,
+    "satellites": 10,
+    "seed": 95004,
+    "windows": 16495,
+    "sha256": "16ac583748c88b9f1aed28cf5672fb0cf3573acd3c82ce6090c4a52f3dcfab23"
+  }
+]

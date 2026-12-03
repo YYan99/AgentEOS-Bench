@@ -1,0 +1,11 @@
+algorithm: eoh
+workflow_defaults:
+  population_size: 8
+  eoh_offspring_per_generation: 4
+  eoh_parent_count: 2
+  eoh_require_valid_initialization: false
+  eoh_allow_equal_scores: false
+  eoh_validation_selection: false
+  eoh_num_samplers: 1
+  eoh_num_instance_workers: 1
+  eoh_request_timeout_s: 120

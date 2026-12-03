@@ -1,0 +1,4 @@
+algorithm: reevo
+workflow_defaults:
+  population_size: 8
+  reevo_mutation_rate: 0.5

@@ -1,0 +1,14 @@
+profile: basic
+task_lat_min_deg: 3.0
+task_lat_max_deg: 53.0
+task_lon_min_deg: 74.0
+task_lon_max_deg: 133.0
+max_windows_per_satellite_task: 32
+storage_capacity_mb: 2000.0
+energy_capacity_wh: 100.0
+task_data_min_mb: 10.0
+task_data_max_mb: 80.0
+task_energy_min_wh: 0.5
+task_energy_max_wh: 2.0
+large_scale_task_count: 10000
+large_scale_num_satellites: 100

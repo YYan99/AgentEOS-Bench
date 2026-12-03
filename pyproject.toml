@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenteos-bench"
+version = "0.1.0"
+description = "Benchmarking LLM agents for multi-satellite Earth observation scheduling"
+license = {text = "BSD-2-Clause"}
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.22,<2", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+official = ["tqdm"]
+solvers = ["pulp>=2.7,<3"]
+dashboard = ["streamlit>=1.54.0", "plotly>=5.24"]
+figures = ["matplotlib>=3.3"]
+local-llm = ["torch>=2.4", "transformers>=4.45", "accelerate>=1.0"]
+gym = ["gymnasium>=0.29,<1"]
+ppo = ["gymnasium>=0.29,<1", "torch>=2.4,<3"]
+tracking = ["tensorboard>=2.16", "tensorboardX>=2.6", "wandb>=0.17"]
+
+[project.scripts]
+eos = "eos.experiments.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["eos", "eos.*"]
+exclude = ["*.__pycache__*"]
+
+[tool.setuptools.package-data]
+eos = ["**/*.yaml", "**/*.md", "dashboard/*.js", "dashboard/suites/*.json", "LLM4AD_LICENSE.txt", "algorithms/funsearch/LICENSE"]

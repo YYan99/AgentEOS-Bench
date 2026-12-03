@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "suite_id": "agenteos_bench",
+  "title": "AgentEOS-Bench",
+  "subtitle": "Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
+  "scales": [
+    {
+      "id": "200-3",
+      "tasks": 200,
+      "satellites": 3,
+      "mean_windows": 505.4,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    },
+    {
+      "id": "300-3",
+      "tasks": 300,
+      "satellites": 3,
+      "mean_windows": 741.4,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    },
+    {
+      "id": "500-4",
+      "tasks": 500,
+      "satellites": 4,
+      "mean_windows": 1658.8,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    },
+    {
+      "id": "800-5",
+      "tasks": 800,
+      "satellites": 5,
+      "mean_windows": 3322.4,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    },
+    {
+      "id": "1600-8",
+      "tasks": 1600,
+      "satellites": 8,
+      "mean_windows": 10631.0,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    },
+    {
+      "id": "2000-10",
+      "tasks": 2000,
+      "satellites": 10,
+      "mean_windows": 16552.8,
+      "dev_instances": 5,
+      "unseen_instances": 15,
+      "time_limit_s": 60
+    }
+  ],
+  "methods": [
+    {
+      "id": "greedy",
+      "label": "Greedy",
+      "family": "Traditional OR",
+      "color": "#637583",
+      "marker": "circle",
+      "is_llm": false
+    },
+    {
+      "id": "ga",
+      "label": "GA",
+      "family": "Traditional OR",
+      "color": "#4A5C6A",
+      "marker": "circle",
+      "is_llm": false
+    },
+    {
+      "id": "alns",
+      "label": "ALNS",
+      "family": "Traditional OR",
+      "color": "#7D8F9D",
+      "marker": "circle",
+      "is_llm": false
+    },
+    {
+      "id": "ppo",
+      "label": "PPO",
+      "family": "Deep RL",
+      "color": "#94A3AE",
+      "marker": "circle",
+      "is_llm": false
+    },
+    {
+      "id": "funsearch",
+      "label": "FunSearch",
+      "family": "Evolutionary LLM",
+      "color": "#B16917",
+      "marker": "square",
+      "is_llm": true
+    },
+    {
+      "id": "eoh",
+      "label": "EoH",
+      "family": "Evolutionary LLM",
+      "color": "#995384",
+      "marker": "triangle-down",
+      "is_llm": true
+    },
+    {
+      "id": "reevo",
+      "label": "ReEvo",
+      "family": "Evolutionary LLM",
+      "color": "#487CB2",
+      "marker": "diamond",
+      "is_llm": true
+    },
+    {
+      "id": "agentad",
+      "label": "AgentAD",
+      "family": "Evolutionary LLM",
+      "color": "#596735",
+      "marker": "cross",
+      "is_llm": true
+    },
+    {
+      "id": "qwen_dsh",
+      "label": "Qwen3.8-27B + DSH",
+      "family": "AgentEOS",
+      "color": "#148780",
+      "marker": "triangle-up",
+      "is_llm": true
+    },
+    {
+      "id": "deepseek_dsh",
+      "label": "DeepSeek + DSH",
+      "family": "AgentEOS",
+      "color": "#C44937",
+      "marker": "circle",
+      "is_llm": true
+    }
+  ],
+  "main_development": {
+    "200-3": {},
+    "300-3": {},
+    "500-4": {},
+    "800-5": {},
+    "1600-8": {},
+    "2000-10": {}
+  },
+  "development_efficiency": {
+    "200-3": {
+      "funsearch": {
+        "formal_evaluations": 81,
+        "dev_seconds": 15278,
+        "dev_time": "4 h 14 m 38 s",
+        "tokens_m": 1.14
+      },
+      "eoh": {
+        "formal_evaluations": 296,
+        "dev_seconds": 23820,
+        "dev_time": "6 h 37 m 00 s",
+        "tokens_m": 5.21
+      },
+      "reevo": {
+        "formal_evaluations": 40,
+        "dev_seconds": 9787,
+        "dev_time": "2 h 43 m 07 s",
+        "tokens_m": 0.8
+      },
+      "agentad": {
+        "formal_evaluations": 75,
+        "dev_seconds": 1235,
+        "dev_time": "20 m 35 s",
+        "tokens_m": 4.84
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 1,
+        "dev_seconds": 11751,
+        "dev_time": "3 h 15 m 51 s",
+        "tokens_m": 14.38
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 824,
+        "dev_time": "13 m 44 s",
+        "tokens_m": 4.37
+      }
+    },
+    "300-3": {
+      "funsearch": {
+        "formal_evaluations": 82,
+        "dev_seconds": 21910,
+        "dev_time": "6 h 05 m 10 s",
+        "tokens_m": 1.17
+      },
+      "eoh": {
+        "formal_evaluations": 320,
+        "dev_seconds": 12104,
+        "dev_time": "3 h 21 m 44 s",
+        "tokens_m": 5.73
+      },
+      "reevo": {
+        "formal_evaluations": 41,
+        "dev_seconds": 10659,
+        "dev_time": "2 h 57 m 39 s",
+        "tokens_m": 0.78
+      },
+      "agentad": {
+        "formal_evaluations": 75,
+        "dev_seconds": 1430,
+        "dev_time": "23 m 50 s",
+        "tokens_m": 5.11
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 4761,
+        "dev_time": "1 h 19 m 21 s",
+        "tokens_m": 9.2
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 1,
+        "dev_seconds": 1989,
+        "dev_time": "33 m 09 s",
+        "tokens_m": 7.38
+      }
+    },
+    "500-4": {
+      "funsearch": {
+        "formal_evaluations": 81,
+        "dev_seconds": 23220,
+        "dev_time": "6 h 27 m 00 s",
+        "tokens_m": 1.24
+      },
+      "eoh": {
+        "formal_evaluations": 320,
+        "dev_seconds": 25696,
+        "dev_time": "7 h 08 m 16 s",
+        "tokens_m": 5.95
+      },
+      "reevo": {
+        "formal_evaluations": 40,
+        "dev_seconds": 10467,
+        "dev_time": "2 h 54 m 27 s",
+        "tokens_m": 0.86
+      },
+      "agentad": {
+        "formal_evaluations": 75,
+        "dev_seconds": 4698,
+        "dev_time": "1 h 18 m 18 s",
+        "tokens_m": 6.08
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 3,
+        "dev_seconds": 14269,
+        "dev_time": "3 h 57 m 49 s",
+        "tokens_m": 13.37
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 1496,
+        "dev_time": "24 m 56 s",
+        "tokens_m": 7.2
+      }
+    },
+    "800-5": {
+      "funsearch": {
+        "formal_evaluations": 81,
+        "dev_seconds": 22383,
+        "dev_time": "6 h 13 m 03 s",
+        "tokens_m": 1.28
+      },
+      "eoh": {
+        "formal_evaluations": 314,
+        "dev_seconds": 26566,
+        "dev_time": "7 h 22 m 46 s",
+        "tokens_m": 6.22
+      },
+      "reevo": {
+        "formal_evaluations": 40,
+        "dev_seconds": 10493,
+        "dev_time": "2 h 54 m 53 s",
+        "tokens_m": 0.9
+      },
+      "agentad": {
+        "formal_evaluations": 80,
+        "dev_seconds": 3953,
+        "dev_time": "1 h 05 m 53 s",
+        "tokens_m": 4.4
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 3,
+        "dev_seconds": 7201,
+        "dev_time": "2 h 00 m 01 s",
+        "tokens_m": 6.94
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 2065,
+        "dev_time": "34 m 25 s",
+        "tokens_m": 4.91
+      }
+    },
+    "1600-8": {
+      "funsearch": {
+        "formal_evaluations": 81,
+        "dev_seconds": 23951,
+        "dev_time": "6 h 39 m 11 s",
+        "tokens_m": 1.53
+      },
+      "eoh": {
+        "formal_evaluations": 300,
+        "dev_seconds": 27135,
+        "dev_time": "7 h 32 m 15 s",
+        "tokens_m": 6.73
+      },
+      "reevo": {
+        "formal_evaluations": 40,
+        "dev_seconds": 11878,
+        "dev_time": "3 h 17 m 58 s",
+        "tokens_m": 1.07
+      },
+      "agentad": {
+        "formal_evaluations": 80,
+        "dev_seconds": 4510,
+        "dev_time": "1 h 15 m 10 s",
+        "tokens_m": 5.94
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 4,
+        "dev_seconds": 7204,
+        "dev_time": "2 h 00 m 04 s",
+        "tokens_m": 9.17
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 3039,
+        "dev_time": "50 m 39 s",
+        "tokens_m": 2.73
+      }
+    },
+    "2000-10": {
+      "funsearch": {
+        "formal_evaluations": 81,
+        "dev_seconds": 24520,
+        "dev_time": "6 h 48 m 40 s",
+        "tokens_m": 1.68
+      },
+      "eoh": {
+        "formal_evaluations": 301,
+        "dev_seconds": 29159,
+        "dev_time": "8 h 05 m 59 s",
+        "tokens_m": 7.56
+      },
+      "reevo": {
+        "formal_evaluations": 40,
+        "dev_seconds": 12072,
+        "dev_time": "3 h 21 m 12 s",
+        "tokens_m": 1.21
+      },
+      "agentad": {
+        "formal_evaluations": 80,
+        "dev_seconds": 2755,
+        "dev_time": "45 m 55 s",
+        "tokens_m": 4.31
+      },
+      "qwen_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 7201,
+        "dev_time": "2 h 00 m 01 s",
+        "tokens_m": 8.61
+      },
+      "deepseek_dsh": {
+        "formal_evaluations": 2,
+        "dev_seconds": 2357,
+        "dev_time": "39 m 17 s",
+        "tokens_m": 4.72
+      }
+    }
+  },
+  "solver_sources": {},
+  "cpsat_bounds": {
+    "csv_path": "",
+    "scales": [
+      "200-3",
+      "300-3",
+      "500-4"
+    ]
+  },
+  "unseen_generalization": {
+    "per_instance_csv": "",
+    "overrides": []
+  },
+  "cross_scale_transfer": {
+    "source_scale": "500-4",
+    "target_scales": [
+      "800-5",
+      "1600-8",
+      "2000-10"
+    ],
+    "methods": [
+      "funsearch",
+      "eoh",
+      "reevo",
+      "agentad",
+      "qwen_dsh",
+      "deepseek_dsh"
+    ],
+    "pairs_csv": "",
+    "summary_csv": "",
+    "native_csv": "",
+    "diagnostic_csv": ""
+  },
+  "mechanism_ablations": {
+    "scale": "300-3",
+    "summary_csv": "",
+    "runs_csv": "",
+    "unseen_new_csv": "",
+    "unseen_full_csv": "",
+    "variants": [
+      {
+        "id": "full",
+        "label": "AgentEOS (Full)"
+      },
+      {
+        "id": "function",
+        "label": "Restricted to Function-Level"
+      },
+      {
+        "id": "isolated",
+        "label": "No Local Self-Testing"
+      }
+    ]
+  },
+  "decoupled_robustness": {
+    "scale": "300-3",
+    "summary_csv": "",
+    "pairs_csv": "",
+    "method_aliases": {
+      "DeepSeek": "deepseek_dsh",
+      "EoH": "eoh",
+      "Qwen": "qwen_dsh"
+    }
+  },
+  "local_activity_csv": "",
+  "deepseek_solver_modules": {
+    "modules": [
+      "0/1 knapsack DP",
+      "Annealing / bin packing",
+      "Greedy construction",
+      "Ejection / LNS / ALNS",
+      "Binary search for intervals"
+    ],
+    "scales": [
+      "200-3",
+      "300-3",
+      "500-4",
+      "800-5",
+      "1600-8",
+      "2000-10"
+    ],
+    "cells": [
+      [
+        "DP",
+        "Bound check",
+        "DP",
+        "Tested",
+        "Tested",
+        "Tested"
+      ],
+      [
+        "Packing",
+        "SA",
+        "SA + packing",
+        "Tested",
+        "",
+        ""
+      ],
+      [
+        "Density / profit",
+        "12-rule",
+        "Density",
+        "Randomized",
+        "Resource-aware",
+        "Density"
+      ],
+      [
+        "",
+        "LNS",
+        "Backup",
+        "",
+        "Ejection + ALNS",
+        "LNS"
+      ],
+      [
+        "Insertion",
+        "Insertion",
+        "",
+        "Insertion",
+        "Insertion",
+        "Slot search"
+      ]
+    ]
+  }
+}

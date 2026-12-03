@@ -1,0 +1,20 @@
+# Compare the baseline planners on a bundled development instance.
+instances:
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91000
+methods: [greedy, ga, alns, milp]
+seeds: [0]
+time_limit_s: 60.0
+algorithm_parameters:
+  greedy: {}
+  ga:
+    population_size: 32
+    generations: 20
+    elite_size: 2
+    mutation_rate: 0.15
+    crossover_rate: 0.9
+  alns:
+    iterations: 100
+    destroy_fraction: 0.2
+    adaptive: true
+  milp: {}
+output_root: results/compare_baselines

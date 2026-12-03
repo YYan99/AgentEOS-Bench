@@ -1,0 +1,9 @@
+algorithm: ga
+planner_defaults:
+  population_size: 32
+  generations: 20
+  elite_size: 2
+  mutation_rate: 0.15
+  crossover_rate: 0.9
+  time_mutation_rate: 0.25
+  local_repair_attempts: 2

@@ -1,0 +1,5 @@
+scenario: repeat_observation
+seed: 7
+task_count: 200
+num_satellites: 6
+num_planes: 3

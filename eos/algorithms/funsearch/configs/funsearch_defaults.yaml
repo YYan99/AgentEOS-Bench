@@ -1,0 +1,8 @@
+algorithm: funsearch
+workflow_defaults:
+  funsearch_num_islands: 10
+  funsearch_functions_per_prompt: 2
+  funsearch_reset_period: 14400
+  funsearch_cluster_temperature: 0.1
+  funsearch_temperature_period: 30000
+  funsearch_samples_per_prompt: 4

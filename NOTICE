@@ -1,0 +1,35 @@
+AgentEOS-Bench
+Copyright (c) 2026, AgentEOS-Bench Contributors
+The primary project license is BSD-2-Clause (see LICENSE).
+
+LLM4AD
+Copyright Optima Group
+Upstream: https://github.com/Optima-CityU/LLM4AD
+License: BSD-2-Clause, reproduced in eos/LLM4AD_LICENSE.txt.
+
+This distribution contains code from or adapted through LLM4AD in:
+- eos/adapters/llm4ad/
+- eos/algorithms/funsearch/funsearch.py, profiler.py, and paras.yaml
+- eos/algorithms/reevo/reevo.py, population.py, and prompt.py. See
+  eos/algorithms/reevo/upstream.json for provenance, including upstream commit
+  ffb6acf64497be93932c98d25369352efd3865cf.
+- eos/evaluation/execution.py (the Evaluation and SecureEvaluator classes)
+
+LLM4AD's current notices clarify that academic citation and contacting the
+team for commercial collaboration are voluntary, not license conditions.
+https://github.com/Optima-CityU/LLM4AD/blob/main/NOTICE
+https://github.com/Optima-CityU/LLM4AD/blob/main/THIRD_PARTY_NOTICES.md
+
+DeepMind FunSearch program database
+Copyright 2023 DeepMind Technologies Limited
+File: eos/algorithms/funsearch/programs_database.py
+License: Apache-2.0 (see eos/algorithms/funsearch/LICENSE).
+The file retains its original copyright and license notices. Its header
+notes changes for AgentEOS-Bench adapter imports and checkpoint serialization.
+
+Optional DSH workspace plugin
+The integration in sandbox/eos_dsh/plugin/ references @deepseek-ai/dsh-tools
+and @deepseek-ai/dsh-skill-filesystem. These packages are not distributed with
+this project and are subject to their own upstream terms.
+
+See THIRD_PARTY_NOTICES.md for links to the bundled licenses and upstream notices.

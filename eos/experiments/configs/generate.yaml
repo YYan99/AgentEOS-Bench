@@ -1,0 +1,7 @@
+# Generate a small regional survey instance for local experiments.
+scenario: S1
+task_count: 20
+num_satellites: 2
+num_planes: 1
+seed: 7
+output_root: data/instances

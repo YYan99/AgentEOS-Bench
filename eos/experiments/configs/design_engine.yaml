@@ -1,0 +1,13 @@
+provider: openai_compatible
+api_base_url: https://api.openai.com/v1
+api_key_env: OPENAI_API_KEY
+provider_options: {}
+model: your-model-name
+temperature: 0.2
+max_tokens: null
+training_instances: ''
+validation_instances: ''
+max_llm_calls: 100
+max_design_time_s: 3600
+online_time_limit_s: 60
+seed: 0

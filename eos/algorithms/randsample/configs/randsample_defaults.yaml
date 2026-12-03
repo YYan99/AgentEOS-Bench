@@ -1,0 +1,6 @@
+algorithm: randsample
+workflow_defaults:
+  randsample_num_samplers: 16
+  randsample_num_instance_workers: 8
+  randsample_max_inflight_candidates: 16
+  randsample_request_timeout_s: 120

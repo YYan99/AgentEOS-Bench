@@ -1,0 +1,9 @@
+- insert:
+    - id: sat-planner-tools
+      name: /opt/sat-planner/index.js
+    - id: sat-planner-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: sat-planner
+        includeDefaultRoots: false
+        bundledSkillDir: /opt/sat-planner/skills

@@ -1,0 +1,33 @@
+# These example splits use distinct bundled development instances.
+# Paths are relative to the working directory, as in other EOS experiments.
+training_instances:
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91000
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91001
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91002
+validation_instances:
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91003
+total_timesteps: 100000
+seed: 0
+device: cpu
+environment:
+  # EOS-Bench local task decisions; core constraints and profit remain unchanged.
+  decision_mode: eos_bench
+  # 255 feasible placements plus action zero to skip the current task.
+  max_candidates: 255
+  max_tasks: null
+  max_steps: 2049
+  invalid_action_penalty: -1.0
+ppo:
+  learning_rate: 0.0003
+  rollout_steps: 2048
+  batch_size: 256
+  update_epochs: 4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  hidden_size: 128
+validation_interval_updates: 10
+output_root: results/ppo_training

@@ -1,0 +1,10 @@
+time_limit_s: 60
+seeds: [0, 1, 2, 3, 4]
+output_dir: results/frozen
+training_instances:
+  - benchmark/instances/300-3/train_uniform_300_3_seed61000
+  - benchmark/instances/300-3/train_uniform_300_3_seed61001
+  - benchmark/instances/300-3/train_uniform_300_3_seed61002
+  - benchmark/instances/300-3/train_uniform_300_3_seed61003
+  - benchmark/instances/300-3/train_uniform_300_3_seed61004
+

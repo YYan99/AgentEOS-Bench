@@ -1,0 +1,14 @@
+seed: 17
+instance_id: mvp0_hard_seed17
+num_satellites: 3
+altitude_m: 550000.0
+inclination_deg: 60.0
+horizon_s: 86400.0
+step_s: 1.0
+min_elevation_deg: 5.0
+max_off_nadir_deg: 30.0
+preparation_s: 120.0
+task_count: 60
+task_duration_s: 10.0
+revisit_count_min: 1
+revisit_count_max: 3

@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/Optima-CityU/LLM4AD",
+  "commit": "ffb6acf64497be93932c98d25369352efd3865cf",
+  "source_directory": "llm4ad/method/reevo",
+  "source_sha256": {
+    "__init__.py": "d91d6ca39f5dd6dcee70dcefec0ac18812a457afb3ece2608a930b3aaa1f7116",
+    "paras.yaml": "4fae882540982f43ca338548c5f832527ca1a82d5f4739b2995d28d936fc3c76",
+    "population.py": "909c34162f44cdef896a67cfe82f7da4f8e784f5a6c2f30899d2d11e01b4bf8f",
+    "profiler.py": "3ac242a40c8542598496428d9d213bddc2091159607a428ea970f5b30f88a173",
+    "prompt.py": "6f96c5ddc9321dee40c8bb9ec9af7120b79c41ee8e64d03946cc796b6f93ac5e",
+    "reevo.py": "999dde27a474f34711d4e3d96bc2771cb571112eec336198b7a76e4e892eb4c3"
+  },
+  "license": "eos/LLM4AD_LICENSE.txt",
+  "adaptations": [
+    "Platform imports use eos.base and eos.evaluation interfaces.",
+    "Single-worker project runtime supplies scheduling fitness, budgets, requests, artifacts, and checkpoints.",
+    "Per-run RandomState supports deterministic resume with the upstream selection distribution.",
+    "Project population generation budget includes the initial population; all requests count toward the LLM-call budget.",
+    "Project fitness is mean raw training profit; every training instance must be feasible.",
+    "Project model and evaluation failures are surfaced; they are not silently retried.",
+    "Native core preserves mutation-batch sample-limit overshoot; project hard budgets stop between phases.",
+    "Optional upstream TensorBoard/WandB profiler subclasses are replaced by project tracking."
+  ]
+}

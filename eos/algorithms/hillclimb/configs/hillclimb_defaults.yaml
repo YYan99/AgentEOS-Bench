@@ -1,0 +1,5 @@
+algorithm: hillclimb
+workflow_defaults:
+  hillclimb_num_samplers: 4
+  hillclimb_num_evaluators: 4
+  hillclimb_request_timeout_s: 120

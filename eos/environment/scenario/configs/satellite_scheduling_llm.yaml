@@ -1,0 +1,15 @@
+profile: quality
+seed: 7
+instance_id: sat_sched_quality_seed7
+task_count: 50
+num_satellites: 2
+num_planes: 1
+step_s: 1.0
+enforce_single_observation: true
+enable_energy_constraints: false
+enable_storage_constraints: false
+enable_forbidden_windows: true
+enable_quality_constraints: true
+enable_time_dependent_profit: true
+enable_large_scale_ood: false
+ood_mode: none

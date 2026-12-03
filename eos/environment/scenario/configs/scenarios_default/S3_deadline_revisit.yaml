@@ -1,0 +1,5 @@
+scenario: deadline_revisit
+seed: 7
+task_count: 300
+num_satellites: 4
+num_planes: 2

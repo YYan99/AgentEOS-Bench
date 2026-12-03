@@ -1,0 +1,29 @@
+provider: openai_compatible
+api_base_url: https://api.openai.com/v1
+api_key_env: OPENAI_API_KEY
+provider_options: {}
+model: your-model-name
+temperature: 0.5
+max_tokens: null
+training_instances:
+  - benchmark/instances/300-3/train_uniform_300_3_seed61000
+  - benchmark/instances/300-3/train_uniform_300_3_seed61001
+validation_instances:
+  - benchmark/instances/300-3/train_uniform_300_3_seed61002
+max_llm_calls: 100
+max_design_time_s: 3600
+online_time_limit_s: 60
+seed: 0
+agentad_paper_mode: true
+agentad_paper_experiment: comparison
+agentad_disabled_components: ''
+workflow: agentad
+test_instances:
+  - benchmark/instances/300-3/train_uniform_300_3_seed61003
+output_root: results/design_agentad
+resume: false
+family_disjoint_splits: false
+presence_penalty: null
+top_p: 0.9
+frequency_penalty: null
+agentad_max_optimization_rounds: 50

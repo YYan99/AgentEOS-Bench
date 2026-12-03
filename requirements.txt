@@ -1,0 +1,2 @@
+# Install the benchmark, solver baselines, and FunSearch checkpoint utilities.
+-e .[solvers,official]

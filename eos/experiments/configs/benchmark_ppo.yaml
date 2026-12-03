@@ -1,0 +1,14 @@
+# Keep this test split separate from both training and validation.
+instances:
+  - benchmark/instances/200-3/taskset_200-3_200_3_seed91004
+methods: [greedy, ppo]
+seeds: [0, 1, 2]
+time_limit_s: 60.0
+algorithm_parameters:
+  greedy: {}
+  ppo:
+    model_path: results/ppo_training/best.pt
+    device: cpu
+    deterministic: true
+output_root: results/ppo_benchmark
+workers: 1

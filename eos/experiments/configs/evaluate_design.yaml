@@ -1,0 +1,10 @@
+# Point design_root to a completed design run before evaluating the saved solver.
+design_root: results/design_eoh
+test_instances:
+  - benchmark/instances/300-3/train_uniform_300_3_seed61004
+baselines: [greedy, ga, alns, milp]
+seeds: [1, 2, 3]
+time_limit_s: 60.0
+evaluate_design_instances: false
+frozen_time_limit_s: null
+output_root: results/evaluate_design_eoh

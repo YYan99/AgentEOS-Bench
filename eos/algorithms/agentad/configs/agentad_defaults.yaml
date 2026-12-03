@@ -1,0 +1,6 @@
+algorithm: agentad
+workflow_defaults:
+  agentad_paper_mode: true
+  agentad_paper_experiment: comparison
+  agentad_disabled_components: ''
+  agentad_max_optimization_rounds: 50
